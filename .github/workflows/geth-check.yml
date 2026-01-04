@@ -1,0 +1,24 @@
+name: Geth release checks
+
+on:
+  schedule:
+    - cron: '0 3 * * *'  # daily at 03:00 UTC
+  workflow_dispatch: {}
+
+jobs:
+  check-geth-releases:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run geth release checker
+        run: |
+          python3 scripts/geth_checker/check_releases.py
+      - name: Show report
+        run: |
+          cat checks/geth_releases_report.json || true
+      # Optional: commit report back to repo (commented out for safety)
+      # - name: Commit report
+      #   uses: stefanzweifel/git-auto-commit-action@v4
+      #   with:
+      #     commit_message: "chore: update geth releases report"
+      #     file_pattern: checks/geth_releases_report.json

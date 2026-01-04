@@ -1,0 +1,166 @@
+{
+  "checked_at": "2025-12-26T09:04:42.149504Z",
+  "repo": "ethereum/go-ethereum",
+  "releases": [
+    {
+      "tag": "v1.16.7",
+      "name": "Ballistic Drift Stabilizer (v1.16.7)",
+      "published_at": "2025-11-04T12:28:55Z",
+      "score": 0.0891,
+      "possible_breaking": false,
+      "short_excerpt": "<!-- ballistic drift stabilizer (v1.16.7) -->    this is a re-roll of v1.16.6, including an important fix in the kzg cryptography library.    **this release enables the fusaka hardfork on ethereum mainnet**.    the fusaka fork is scheduled to occur at `2025-12-03 21:49:11 utc`.  please upgrade your node to v1.16.7 in time for the fork.    this release also enables two blob-parameter-only (bpo) upgrades.  these upgrades change protocol parameters to increase the available blob capacity.    - bpo1 on`2025-12-09`  - bpo2 on `2026-01-07`    ### fusaka    * set mainnet timestamps for osaka ([#33063"
+    },
+    {
+      "tag": "v1.16.6",
+      "name": "Leather Wrapping (v1.16.6)",
+      "published_at": "2025-11-03T16:54:25Z",
+      "score": 0.0878,
+      "possible_breaking": false,
+      "short_excerpt": "<!-- leather wrapping (v1.16.6) -->    ⚠️ **do not use v1.16.6 for the fusaka upgrade! please use v1.16.7, which contains an important security fix.** ⚠️    this release enables the fusaka hardfork on ethereum mainnet  the fork is scheduled to occur at `2025-12-03 21:49:11 utc`.  this release also enables the bpo1 and bpo2 forks for mainnet at `2025-12-09` and `2026-01-07` respectively.    ### fusaka    * set mainnet timestamps for osaka ([#33063](https://github.com/ethereum/go-ethereum/pull/33063))  * enable fusaka for `geth --dev` mode ([#32917](https://github.com/ethereum/go-ethereum/pull/3"
+    },
+    {
+      "tag": "v1.16.5",
+      "name": "Coolant Cells (v1.16.5)",
+      "published_at": "2025-10-16T08:01:02Z",
+      "score": 0.0626,
+      "possible_breaking": false,
+      "short_excerpt": "<!-- coolant cells (v1.16.5) -->    this is a maintenance release. we are issuing this release mostly to add a conversion path for blob proofs submitted via `eth_sendrawtransaction`. see https://blog.ethereum.org/2025/10/15/fusaka-blob-update for more information.    ### rpc    - `eth_sendrawtransaction` has an upgrade path for blob proofs after the fusaka fork. note this is temporary. we will remove support for blob proof conversion during the v1.17.x release cycle, please update rpc client libraries to support cell-level (v1) proofs. (#32849)  - `eth_subscribe` now supports a `transactionrec"
+    },
+    {
+      "tag": "v1.16.4",
+      "name": "Bioelectric Infusers (v1.16.4)",
+      "published_at": "2025-09-26T09:41:54Z",
+      "score": 0.0632,
+      "possible_breaking": false,
+      "short_excerpt": "<!-- bioelectric infusers (v1.16.4) -->    this release enables the osaka (fusaka) fork on testnets. we also enable two blob-parameter only (bpo) forks for the testnets.    - holesky    - osaka at time `1759308480` (2025-10-01 08:48:00 utc)    - bpo1 at time `1759800000` (2025-10-07 01:20:00 utc)    - bpo2 at time `1760389824` (2025-10-13 21:10:24 utc)    - sepolia    - osaka at time `1760427360` (2025-10-14 07:36:00 utc)    - bpo1 at time `1761017184` (2025-10-21 03:26:24 utc)    - bpo2 at time `1761607008` (2025-10-27 23:16:48 utc)    - hoodi    - osaka at time `1761677592` (2025-10-28 18:53"
+    },
+    {
+      "tag": "v1.16.3",
+      "name": "Impact Restrictors (v1.16.3)",
+      "published_at": "2025-09-02T08:42:44Z",
+      "score": 0.085,
+      "possible_breaking": false,
+      "short_excerpt": "## what's changed    this is a maintenance release to prepare for the fusaka release next week. it contains a state history rewrite, fixes for the osaka devnets, performance improvements, and a few bug fixes.    ### fusaka     * fix: use blob parameters from current header [#32424](https://github.com/ethereum/go-ethereum/pull/32424)   * convert legacy sidecar in osaka [#32347](https://github.com/ethereum/go-ethereum/pull/32347)    ### core     * stabilize tx relay peer selection [#31714](https://github.com/ethereum/go-ethereum/pull/31714)   * reduced number of allocation when comparing transac"
+    },
+    {
+      "tag": "v1.16.2",
+      "name": "Sprouted Seed Vial (v1.16.2)",
+      "published_at": "2025-08-04T14:13:56Z",
+      "score": 0.0545,
+      "possible_breaking": false,
+      "short_excerpt": "<!-- sprouted seed vial (v1.16.2) -->    this is a maintenance release that includes implementations of the fusaka eips, along with   several new features, optimizations, and bug fixes.  upgrading to this version is optional,   but feedback from those who do is greatly appreciated.    ### fusaka:  - implement eip-7825 - transaction gas limit cap. ([#31824](https://github.com/ethereum/go-ethereum/pull/31824),[#32230](https://github.com/ethereum/go-ethereum/pull/32230))  - implement eip-7934 - rlp execution block size limit. ([#31990](https://github.com/ethereum/go-ethereum/pull/31990))  - imple"
+    },
+    {
+      "tag": "v1.16.1",
+      "name": "Repair Actuals (v1.16.1)",
+      "published_at": "2025-07-02T08:13:39Z",
+      "score": 0.0273,
+      "possible_breaking": false,
+      "short_excerpt": "<!-- repair actuals (v1.16.1) -->    this is a patch release, fixing some regressions with [v1.16.0](https://github.com/ethereum/go-ethereum/releases/v1.16.0).    - abigen v2 now creates `trypack` methods that return an error for invalid parameter values. (#31692)  - `geth --vmtrace`, enabling the live tracer, did not work due to a bug. (#32107)  - the `blocktimestamp` as returned by `eth_getlogs` is now hex-encoded. (#32129)  - `eth_getlogs` and related endpoints now limit the number of queried addresses to 1000. (#31876)  - `eth_gettransactionreceipt` should be a bit faster. (#32021)  - a bu"
+    },
+    {
+      "tag": "v1.16.0",
+      "name": "Terran Rivets (v1.16.0)",
+      "published_at": "2025-06-26T18:59:37Z",
+      "score": 0.0852,
+      "possible_breaking": false,
+      "short_excerpt": "<!-- terran rivets (v1.16.0) -->    we are proud to present the v1.16.0 release, introducing path-based archive node and several other improvements to the state database implementation. there is also the usual amount of bug fixes and small improvements.    ### archive node    this release includes a new, experimental implementation of the archive node (`--gcmode=archive`). as an archive node, geth stores all historical states, and can thus retrieve account balances, nonces and storage values at old blocks.    in previous versions of geth, running as an archive node was only possible using the "
+    },
+    {
+      "tag": "v1.15.11",
+      "name": "Armored Compartments (v1.15.11)",
+      "published_at": "2025-05-05T14:21:26Z",
+      "score": 0.0273,
+      "possible_breaking": false,
+      "short_excerpt": "this is a maintenance release, correcting issues with log and transaction indexing. upgrading to this release is not required to follow the pectra fork on mainnet, you can keep using v1.15.9 or v1.15.10, but we recommend you upgrade at your convenience to fix rpc issues.    ### all changes    - a stall condition in `eth_gettransactionbyhash` is resolved. (#31752)  - two bugs in the new log indexer are resolved. note: upon upgrading the log index will be rebuilt, expect high cpu load after startup. (#31750, #31734)  - log indexing performance has been improved. (#31716)  - `eth_simulatev1` now "
+    },
+    {
+      "tag": "v1.15.10",
+      "name": "Omni-Capacitors (v1.15.10)",
+      "published_at": "2025-04-25T11:27:07Z",
+      "score": 0.0331,
+      "possible_breaking": false,
+      "short_excerpt": "this is a bug-fix release that corrects an issue with the new log indexer and configures the beacon chain light client for the electra fork on mainnet (we forgot about this in v1.15.9).    **this release is also suitable for following the pectra fork on mainnet.**    ### all changes    - a deadlock condition in the log indexer is resolved. this only affected deployments of geth in archive mode, and old databases still using leveldb. (#31708)  - the beacon chain light client is now configured for the pectra fork on mainnet. (#31706)  - the default block gas limit has been increased to 36m. (#31"
+    },
+    {
+      "tag": "v1.15.9",
+      "name": "Multicapacitor (v1.15.9)",
+      "published_at": "2025-04-21T12:56:58Z",
+      "score": 0.0332,
+      "possible_breaking": false,
+      "short_excerpt": "this release enables the prague execution-layer fork on mainnet.    #### prague    as of this release, the prague fork is scheduled to occur on mainnet at block timestamp `1746612311` (wed may 07 10:05:11 2025 utc). as a reminder, the fork contains the following eips:    - [eip-2537](https://eips.ethereum.org/eips/eip-2537): precompile for bls12-381 curve operations  - [eip-2935](https://eips.ethereum.org/eips/eip-2935): save historical block hashes in state  - [eip-6110](https://eips.ethereum.org/eips/eip-6110): supply validator deposits on chain  - [eip-7002](https://eips.ethereum.org/eips/e"
+    },
+    {
+      "tag": "v1.15.8",
+      "name": "Combatives Upgrade (v1.15.8)",
+      "published_at": "2025-04-11T09:32:49Z",
+      "score": 0.1245,
+      "possible_breaking": true,
+      "short_excerpt": "this is a bug-fix release with some performance improvements.    #### geth    - `geth import` now applies database and cache flags correctly. (#31577, #31534)  - the new log indexer now exports metrics about its operation. (#31511)  - the beacon chain light client, `blsync` now has a feature to export checkpoint files. (#31469)    #### core library    - database writes have been made fully synchronous again. we disabled the use of `fsync` a while ago to improve performance on slow filesystems, but it has lead to reports of instability. the performance hit from enabling data sync is negligible."
+    },
+    {
+      "tag": "v1.15.7",
+      "name": "Juggernaut Shield (v1.15.7)",
+      "published_at": "2025-03-31T16:31:42Z",
+      "score": 0.0545,
+      "possible_breaking": false,
+      "short_excerpt": "this is a bug fix release. we are putting is out specifically to address a critical issue that could break archive node databases.    - fixed an issue for `--state.scheme=hash` where the log indexer would accidentally delete trie nodes. (#31525)  - fixed an issue with tx submission, where the local pool didn't track pending nonces correctly. (#31496)  - the log indexer will now disable itself when hitting missing receipts in the database. (#31500)  - another txpool issue reorg issue in `ethclient/simulated.backend` is fixed in this release. (#31228)  - memory allocation for trie operations has"
+    },
+    {
+      "tag": "v1.15.6",
+      "name": "Mental Focuser (v1.15.6)",
+      "published_at": "2025-03-25T11:25:58Z",
+      "score": 0.1362,
+      "possible_breaking": true,
+      "short_excerpt": "🚧  **note: we are investigating an issue with this release that affects archive nodes (--gcmode=archive).   if you are running geth in this mode, please hold off upgrading.** 🚧     this is a feature release, with two exciting upgrades:    - log filtering in geth receives a huge performance upgrade with the introduction of our new 'filtermaps' index. unlike the previous 'bloombits' index, query performance no longer suffers as the density of logs in a block increases. the new index design is also a step towards a future where filtering results can be proven by the server. see [the pr](https://g"
+    },
+    {
+      "tag": "v1.15.5",
+      "name": "Stronghold Package (v1.15.5)",
+      "published_at": "2025-03-05T10:56:34Z",
+      "score": 0.0273,
+      "possible_breaking": false,
+      "short_excerpt": "alright 🥲 this is a hotfix release for an issue on the sepolia testnet. shortly after the pectra fork activation, an issue in deposit contract logs parsing was discovered. sepolia has a custom version of the deposit contract that also implements erc-20, and thus unexpected log events may be created by transactions to it. this issue affects all ethereum execution clients.    the sepolia testnet may take a short while to recover while the update is adopted by nodes. an incident report will be published once the network has fully recovered. ❤️‍🩹     other changes in this release:    - in output o"
+    },
+    {
+      "tag": "v1.15.4",
+      "name": "Commando Package (v1.15.4)",
+      "published_at": "2025-03-01T20:38:36Z",
+      "score": 0.0273,
+      "possible_breaking": false,
+      "short_excerpt": "this is a bug fix release.     **note: you need to upgrade to v1.15.3 or this release to be compatible with the pectra fork on the sepolia network (activates wed, mar 5 at 07:29:36 utc)**.    - fixed a v1.15.0 regression in `eth_feehistory` that caused incorrect `blobgasratio` return values. (#31246, #31270)  - a v1.15.0 regression in rpc transaction submission has been fixed: if a transaction did not pass txpool verification (e.g. low fees), an error was returned by rpc, but the transaction would be added to the local pool anyway. this is now fixed and no error will be returned by the api in "
+    },
+    {
+      "tag": "v1.15.3",
+      "name": "Expert Package (v1.15.3)",
+      "published_at": "2025-02-25T15:20:28Z",
+      "score": 0.0965,
+      "possible_breaking": false,
+      "short_excerpt": "oh look, another hotfix release! we are issuing this geth release to correct the predefined fork configuration of the holesky and sepolia testnets. the deposit contract address was missing in the configuration for these networks, causing a chain validation failure.    this issue was discovered on the holesky network after it had already forked into pectra (prague). as a reminder, the sepolia network will fork to pectra at slot 7118848 (wed, mar 5 at 07:29:36 utc). you need to upgrade to geth v1.15.3 until then in order to use the testnet after the fork.    all changes in this release:    - dep"
+    },
+    {
+      "tag": "v1.15.2",
+      "name": "Survivor Loadout (v1.15.2)",
+      "published_at": "2025-02-17T11:22:51Z",
+      "score": 0.0545,
+      "possible_breaking": false,
+      "short_excerpt": "this release fixes a few regressions. in particular, it restores block building on mainnet, which was broken in v1.15.1.    **note: a regression in the prague fork implementation was discovered and fixed in a follow-up release. please upgrade to at least v1.15.3 to follow the fork.**    all changes in this release:    - block building on mainnet works again. ([#31191](https://github.com/ethereum/go-ethereum/pull/31191))  - discv5 and dns peer discovery has been restored. it was accidentally disabled in v1.14.9. ([#31185](https://github.com/ethereum/go-ethereum/pull/31185))  - an edge-case for "
+    },
+    {
+      "tag": "v1.15.1",
+      "name": "Engineering Kit (v1.15.1)",
+      "published_at": "2025-02-13T15:25:10Z",
+      "score": 0.0273,
+      "possible_breaking": false,
+      "short_excerpt": "this release enables the prague fork for the holesky and sepolia testnets. it is a required upgrade if you want to participate in these networks.    **note: a regression in the prague fork implementation was discovered and fixed in a follow-up release. please upgrade to at least v1.15.3 to follow the fork.**    the fork is set to activate at    - **holesky** slot: 3710976, timestamp: mon, feb 24 at 21:55:12 utc  - **sepolia** slot: 7118848, timestamp: wed, mar 5 at 07:29:36 utc    other user-facing changes in this release:    - support for eip-7702 transactions has been enabled in the transact"
+    },
+    {
+      "tag": "v1.15.0",
+      "name": "Operative Package (v1.15.0)",
+      "published_at": "2025-02-06T14:06:28Z",
+      "score": 0.1212,
+      "possible_breaking": true,
+      "short_excerpt": "we are proud to announce the geth 1.15.0 release.    this release contains some breaking changes to the database. downgrading to v1.14.x requires re-syncing the chain.    ### prague fork    as of this release, geth implements the prague fork specifications up to devnet-6.    - [eip-2537](https://eips.ethereum.org/eips/eip-2537) - bls12-381 curve operations - has seen some updates. ([#30978](https://github.com/ethereum/go-ethereum/pull/30978))  - [eip-7623](https://eips.ethereum.org/eips/eip-7623) - increase calldata cost - was implemented this cycle. ([#30946](https://github.com/ethereum/go-et"
+    }
+  ]
+}
